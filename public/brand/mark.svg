@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Latchwell mark">
+  <rect width="64" height="64" rx="4" fill="#14221e"/>
+  <path d="M14 34V22h8v4h16v-4h8v12h-4v14H18V34h-4z" fill="#e7f0ec"/>
+  <path d="M30 40h8v10h-8z" fill="#0c6e62"/>
+</svg>

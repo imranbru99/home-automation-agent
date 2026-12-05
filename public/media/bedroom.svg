@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Bed and reading lamp">
+  <rect width="320" height="180" fill="#e7f0ec"/>
+  <rect x="40" y="78" width="180" height="56" fill="#f7fbf9" stroke="#14221e" stroke-width="3"/>
+  <rect x="40" y="64" width="36" height="28" fill="#f7fbf9" stroke="#14221e" stroke-width="3"/>
+  <path d="M250 134V78" stroke="#14221e" stroke-width="3"/>
+  <path d="M250 78h28" stroke="#0c6e62" stroke-width="3"/>
+  <circle cx="278" cy="86" r="8" fill="#0c6e62"/>
+</svg>

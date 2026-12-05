@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Kettle on a counter">
+  <rect width="320" height="180" fill="#e7f0ec"/>
+  <path d="M24 120h272" stroke="#14221e" stroke-width="3"/>
+  <rect x="118" y="62" width="72" height="58" rx="8" fill="#f7fbf9" stroke="#14221e" stroke-width="3"/>
+  <path d="M190 84h22" stroke="#0c6e62" stroke-width="3"/>
+  <path d="M136 62c8-18 34-18 42 0" fill="none" stroke="#14221e" stroke-width="3"/>
+</svg>

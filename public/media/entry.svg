@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Front door and sconce">
+  <rect width="320" height="180" fill="#e7f0ec"/>
+  <rect x="118" y="28" width="84" height="124" fill="#f7fbf9" stroke="#14221e" stroke-width="3"/>
+  <circle cx="184" cy="92" r="4" fill="#0c6e62"/>
+  <path d="M70 48h18v28H70z" fill="none" stroke="#14221e" stroke-width="3"/>
+  <path d="M79 76v18" stroke="#0c6e62" stroke-width="3"/>
+</svg>
